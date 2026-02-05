@@ -1,0 +1,17 @@
+{
+    "appTitle": "Súper Notas",
+    "searchPlaceholder": "Buscar notas...",
+    "addNote": "Añadir Nota",
+    "delete": "Eliminar",
+    "save": "Guardar",
+    "title": "Título",
+    "content": "Contenido",
+    "settings": "Ajustes",
+    "theme": "Tema",
+    "language": "Idioma",
+    "providerMode": "Modo Provider",
+    "blocMode": "Modo BLoC",
+    "batteryLevel": "Nivel de Batería: {level}%",
+    "biometricUnlock": "Desbloquear para ver notas secretas",
+    "securityPin": "PIN de Seguridad"
+}

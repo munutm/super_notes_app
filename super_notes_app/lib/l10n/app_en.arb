@@ -1,0 +1,24 @@
+{
+  "appTitle": "Super Notes",
+  "searchPlaceholder": "Search notes...",
+  "addNote": "Add Note",
+  "delete": "Delete",
+  "save": "Save",
+  "title": "Title",
+  "content": "Content",
+  "settings": "Settings",
+  "theme": "Theme",
+  "language": "Language",
+  "providerMode": "Provider Mode",
+  "blocMode": "BLoC Mode",
+  "batteryLevel": "Battery Level: {level}%",
+  "@batteryLevel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "biometricUnlock": "Unlock to view secret notes",
+  "securityPin": "Security PIN"
+}
